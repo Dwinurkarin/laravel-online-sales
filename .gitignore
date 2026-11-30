@@ -25,3 +25,5 @@ Thumbs.db
 .postman/
 body.json
 login-body.json
+.vercel
+.env*

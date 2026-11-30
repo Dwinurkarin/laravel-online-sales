@@ -1,5 +1,4 @@
 $kind: collection
-name: online sales rest api
 variables:
   base_url: ""
   customer_token: ""
